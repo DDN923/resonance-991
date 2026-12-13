@@ -43,7 +43,7 @@
 <script>
 'use strict';
 // 공개 전 아래 설정의 빈 문자열을 실제 주소로 변경합니다. 같은 폴더 이미지 예: './seo-iheon.webp'
-const CONFIG = { portrait: 'assets/iheon.webp', tookit: 'https://tookit.ai/character/u/7709e3d6-5b29-4db7-9177-5ce0bd3ea95a/profile', cast: { yoon: '', ma: '', cha: '', oh: '', baek: '', lark: '' } };
+const CONFIG = { portrait: 'assets/iheon.webp', tookit: 'https://tookit.ai/character/u/7709e3d6-5b29-4db7-9177-5ce0bd3ea95a/profile', cast: { yoon: 'assets/cast-yoon.webp', ma: 'assets/cast-ma.webp', cha: 'assets/cast-cha.webp', oh: 'assets/cast-oh.webp', baek: 'assets/cast-baek.webp', lark: 'assets/cast-lark.webp' } };
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 if(CONFIG.portrait){const img=$('#portrait-image');img.addEventListener('load',()=>{img.hidden=false;$('#portrait-art').hidden=true;$('#portrait-label').hidden=true;});img.addEventListener('error',()=>{img.hidden=true;$('#portrait-art').hidden=false;$('#portrait-label').hidden=false;});img.src=CONFIG.portrait;}
